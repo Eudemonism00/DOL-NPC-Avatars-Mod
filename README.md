@@ -18,49 +18,14 @@
 
 > 图像说明：您已使用NPC头像增添模组。游戏作者并未提供各位角色的具体形象，头像为模组二次创作，仅供爱好者交流，请勿将其当作官方形象。
 
-### 示例
-
-<details>
-
-<summary>点击展开图片</summary>
-
-![sample1](https://github.com/Eudemonism00/DOL-npc-avatars-mod/assets/152267917/b4ad653b-ca87-4012-bed3-18e0b2f752b5)
-
-![sample2](https://github.com/Eudemonism00/DOL-npc-avatars-mod/assets/152267917/5d9b9752-7d8c-467e-8089-9ec60b8422df)
-
-</details>
-
 ## 使用说明
-
-### 版本说明
-
-- NPC Avatars Mod：可单独加载无需简易框架，如果SF版出现问题则选择该版本
-- ~~NPC Avatars Mod (SF)：简易框架版~~
-
-**因为简易框架不适配新版本，停止更新SF版，请直接下载普通版。**
 
 ### 必须下载
 
 - NPC Avatars Mod *（mod本体，点击右边release下载）*
 - 带有Modloader的游戏本体 *（用于加载mod）*
-- ~~Simple Frameworks （前置）~~
-- ~~NPC Avatars Mod (SF) （mod本体，点击右边release下载）~~
 
-### 相关链接
-
-[modloader](https://github.com/Lyoko-Jeremie/sugarcube-2-ModLoader)
-
-[汉化发布仓库](https://github.com/Eltirosto/Degrees-of-Lewdity-Chinese-Localization) （说明文档中包含mod加载方式）
-
-[简易框架](https://github.com/emicoto/DOLMods/releases)
-
-### 加载顺序
-
-~~首先加载简易框架（Simple Frameworks），再加载NPC Avatars Mod (SF)。~~
-
-如果你使用临时版，直接加载NPC Avatars Mod，不需要简易框架。
-
-## 问题反馈
+### 问题反馈
 
 反馈群：832410983
 
@@ -70,13 +35,15 @@ Discord：Eudemonism00
 
 感谢Vrelnir，<3<3<3
 
-感谢[Lyoko-Jeremie](https://github.com/Lyoko-Jeremie)编写了Modloader、[Number_Sir](https://github.com/NumberSir)制作了模组编写助手，你们让这个mod成为可能
+感谢[Lyoko-Jeremie](https://github.com/Lyoko-Jeremie)编写了Modloader、[Number_Sir](https://github.com/NumberSir)制作了模组编写助手，你们让这个mod成为可能！
 
-感谢[狐千月](https://github.com/emicoto)提供简易框架还有代码指导，如果大家有什么想法也可以尝试一下简易框架！
+感谢[狐千月](https://github.com/emicoto)提供简易框架和代码指导。
 
-感谢[鲤鱼旗](https://github.com/koooooiCarp)的bug反馈和代码指导
+感谢[枫桦叶](https://github.com/MaplebirchLeaf/SCML-DOL-maplebirchframework)提供代码指导。
 
-感谢[miyako4828](https://github.com/miyakoAki4828)在说明书编写上的帮助
+感谢[鲤鱼旗](https://github.com/koooooiCarp)的bug反馈和代码指导。
+
+感谢[miyako4828](https://github.com/miyakoAki4828)在说明书编写上的帮助。
 
 感谢[mae](https://github.com/Maenoko)（是mae还是mea("▔□▔)），
 
@@ -85,3 +52,15 @@ Discord：Eudemonism00
 ## 友情链接
 
 [苯环](https://github.com/Nephthelana)（帮我找回了账号的人） - [更多恋人模组](https://github.com/Nephthelana/DoL-More-Love-Interests-Mod)
+
+## 更新日志
+
+### NPC Avatars Mod v.2.0.0
+
+增加了头像风格切换功能，选项性能页面拉到最底处进行设置。
+
+增加了不同风格的头像，感谢枫桦叶、cici、加辣、脆筒、ringo、狂伶、adv、YE、c77（排名不分先后）。
+
+对新版本进行了适配，感谢寄寄子的修复。
+
+写了更新日志。
